@@ -16,7 +16,8 @@
 
 ### About Me
 
-I'm a **UI/UX Designer with 3+ years of experience** designing scalable digital products across web and mobile. I specialize in UX systems, design systems, and AI-augmented design workflows (`Claude → Figma → Claude`) that turn ideas into high-fidelity prototypes and shipped products.
+UI/UX Designer with 4 years of experience designing web and mobile products. Focused on creating intuitive user experiences, building design systems, and using AI-powered tools to streamline the design process. 
+Skilled in translating ideas into practical solutions through thoughtful design and close collaboration with product and development teams.
 
 ---
 
