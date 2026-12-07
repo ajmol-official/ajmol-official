@@ -6,7 +6,6 @@
 </p>
 
 <p align="center">
-  <a href="https://ajmol-official.github.io/resume/">Live Resume</a> ·
   <a href="https://ajmol-official.github.io/resume/Ajmol_Hossain_Resume.pdf">Resume (PDF)</a> ·
   <a href="https://thebookcircle.org">TheBookCircle</a> ·
   <a href="https://www.behance.net/ajmalh">Behance</a> ·
